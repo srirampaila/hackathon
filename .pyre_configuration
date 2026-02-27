@@ -1,0 +1,8 @@
+{
+  "site_package_search_strategy": "all",
+  "search_path": [
+    ".",
+    "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages"
+  ],
+  "source_directories": ["."]
+}
